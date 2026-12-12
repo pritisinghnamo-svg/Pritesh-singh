@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="hi">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="theme-color" content="#07150f">
+    <meta name="description" content="Cricket 25 — 3D mobile cricket prototype.">
+    <title>Cricket 25 — 3D Cricket</title>
+    <link rel="manifest" href="./manifest.webmanifest">
+    <link rel="icon" href="./icon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="./styles.css">
+  </head>
+  <body>
+    <main class="app">
+      <header class="topbar">
+        <a class="brand" href="./" aria-label="Cricket 25 home">
+          <span class="brand-mark">C<span>25</span></span>
+          <span class="brand-name">CRICKET <b>25</b></span>
+        </a>
+        <span class="ad-free"><span>✦</span> बिना विज्ञापन</span>
+      </header>
+
+      <section class="setup">
+        <div class="intro">
+          <p class="eyebrow"><span class="live-dot"></span> 3D मोबाइल क्रिकेट</p>
+          <h1>मैदान में<br><span>उतरिए।</span></h1>
+        </div>
+        <label for="tournament">टूर्नामेंट / सीज़न</label>
+        <select id="tournament">
+          <optgroup label="IPL">
+            <option>IPL 2008</option><option>IPL 2009</option><option>IPL 2010</option><option>IPL 2011</option><option>IPL 2012</option><option>IPL 2013</option><option>IPL 2014</option><option>IPL 2015</option><option>IPL 2016</option><option>IPL 2017</option><option>IPL 2018</option><option>IPL 2019</option><option>IPL 2020</option><option>IPL 2021</option><option>IPL 2022</option><option>IPL 2023</option><option>IPL 2024</option><option>IPL 2025</option><option>IPL 2026</option>
+          </optgroup>
+          <optgroup label="ICC Cricket World Cup">
+            <option>World Cup 1975</option><option>World Cup 1979</option><option>World Cup 1983</option><option>World Cup 1987</option><option>World Cup 1992</option><option>World Cup 1996</option><option>World Cup 1999</option><option>World Cup 2003</option><option>World Cup 2007</option><option>World Cup 2011</option><option>World Cup 2015</option><option>World Cup 2019</option><option>World Cup 2023</option>
+          </optgroup>
+          <optgroup label="ICC T20 World Cup">
+            <option>T20 World Cup 2007</option><option>T20 World Cup 2009</option><option>T20 World Cup 2010</option><option>T20 World Cup 2012</option><option>T20 World Cup 2014</option><option>T20 World Cup 2016</option><option>T20 World Cup 2021</option><option>T20 World Cup 2022</option><option>T20 World Cup 2024</option><option>T20 World Cup 2026</option>
+          </optgroup>
+        </select>
+      </section>
+
+      <section class="game-panel" aria-label="3D cricket match">
+        <div class="score-header">
+          <div>
+            <p class="eyebrow" id="match-event">IPL 2008 · PRACTICE</p>
+            <div class="score-line"><strong id="score">0/0</strong><span id="overs">0.0 ओवर</span></div>
+          </div>
+          <div class="target"><span>लक्ष्य</span><strong>—</strong></div>
+        </div>
+        <div class="match-meta"><span id="run-rate">रन रेट 0.00</span><span id="balls-remaining">12 गेंद · 3 विकेट</span></div>
+        <div id="scene-wrap" class="scene-wrap">
+          <div id="scene-loading" class="scene-loading">3D मैदान तैयार हो रहा है…</div>
+          <div class="scene-caption"><span class="live-dot"></span><span id="commentary">मैदान तैयार है</span></div>
+        </div>
+        <div class="controls">
+          <button id="bowl-button" class="bowl-button" type="button">गेंद डालें <span>●</span></button>
+          <span id="timing-hint" class="timing-hint">गेंद आते ही शॉट चुनें</span>
+        </div>
+        <div class="shot-grid" aria-label="शॉट चुनें">
+          <button class="shot-button" data-shot="defend" type="button"><span>🛡</span>डिफेंड</button>
+          <button class="shot-button" data-shot="drive" type="button"><span>↗</span>ड्राइव</button>
+          <button class="shot-button" data-shot="loft" type="button"><span>⌁</span>लॉफ्ट</button>
+          <button class="shot-button" data-shot="sweep" type="button"><span>↘</span>स्वीप</button>
+        </div>
+      </section>
+
+      <p class="note">यह शुरुआती 3D prototype है। आधिकारिक लोगो, ट्रॉफी, player models और commentary assets अभी शामिल नहीं हैं।</p>
+      <footer><span>CRICKET 25</span><span>3D prototype · Android-friendly</span></footer>
+    </main>
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+    <script type="module" src="./game.js"></script>
+  </body>
+</html>

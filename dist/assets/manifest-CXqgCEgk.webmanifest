@@ -1,0 +1,20 @@
+{
+  "name": "Cricket 25",
+  "short_name": "Cricket 25",
+  "description": "बिना विज्ञापनों वाला मोबाइल क्रिकेट गेम प्रोटोटाइप",
+  "lang": "hi",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#07150f",
+  "theme_color": "#07150f",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
