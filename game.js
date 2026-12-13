@@ -13,6 +13,16 @@ const oversNode = document.querySelector("#overs");
 const rateNode = document.querySelector("#run-rate");
 const remainingNode = document.querySelector("#balls-remaining");
 const eventNode = document.querySelector("#match-event");
+const modeButtons = [...document.querySelectorAll(".mode-card")];
+let selectedMode = "Quick Match";
+modeButtons.forEach((button) => {
+  button.addEventListener("click", () => {
+    modeButtons.forEach((item) => item.classList.remove("active"));
+    button.classList.add("active");
+    selectedMode = button.dataset.mode;
+    eventNode.textContent = `${eventSelect.value} · ${selectedMode.toUpperCase()}`;
+  });
+});
 
 const scene = new THREE.Scene();
 scene.background = new THREE.Color("#91b9d1");
@@ -357,7 +367,7 @@ function settle(shot, timedOut = false) {
 }
 
 eventSelect.addEventListener("change", () => {
-  eventNode.textContent = `${eventSelect.value} · PRACTICE`;
+  eventNode.textContent = `${eventSelect.value} · ${selectedMode.toUpperCase()}`;
 });
 bowlButton.addEventListener("click", bowl);
 shotButtons.forEach((button) => {
